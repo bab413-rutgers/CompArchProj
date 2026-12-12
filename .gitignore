@@ -1,0 +1,16 @@
+#PlatformIO build directory and local dependencies
+.pio/
+
+#VS Code specific settings (optional, can be modified based on your needs)
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+#Compiled binaries and temporary files
+*.elf
+*.bin
+*.hex
+*.map
+
+#OS files
+.DS_Store
+Thumbs.db
