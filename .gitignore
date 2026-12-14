@@ -11,6 +11,9 @@
 *.hex
 *.map
 
+#dht11 library
+/dht
+
 #OS files
 .DS_Store
 Thumbs.db
